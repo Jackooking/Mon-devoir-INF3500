@@ -1,0 +1,144 @@
+/* --- Styles globaux --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Police claire et épurée */
+}
+
+body {
+    background-color: #ffffff;
+    color: #4a4a4a; /* Gris foncé pour le texte */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Mise en page principale (Flexbox) --- */
+.main-container {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    background-color: #fff;
+}
+
+/* --- Section Gauche (Formulaire) --- */
+.form-section {
+    flex: 1;
+    padding: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-section h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+/* --- Styles du formulaire --- */
+.input-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.input-group input, 
+.input-group select {
+    border: none;
+    border-bottom: 1px solid #ccc; /* Bordure inférieure uniquement */
+    padding: 8px 0;
+    font-size: 1rem;
+    color: #333;
+    background-color: transparent;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+/* Bordure bleue lorsqu'un champ est actif */
+.input-group input:focus, 
+.input-group select:focus {
+    border-bottom: 2px solid #7bc6e8; 
+}
+
+/* --- Case à cocher --- */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.checkbox-group input {
+    margin-right: 10px;
+}
+
+.checkbox-group a {
+    color: #7bc6e8; /* Lien bleu clair */
+    text-decoration: none;
+}
+
+.checkbox-group a:hover {
+    text-decoration: underline;
+}
+
+/* --- Bouton de soumission --- */
+.signup-btn {
+    background-color: #a3d9f3; /* Bleu clair */
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 50px; /* Forme de pilule */
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre portée subtile */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signup-btn:hover {
+    background-color: #7bc6e8;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Section Droite (Image) --- */
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.image-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- Réactivité (Responsive) pour petits écrans --- */
+@media (max-width: 800px) {
+    .main-container {
+        flex-direction: column; /* L'image passe sous le formulaire */
+    }
+    
+    .form-section {
+        padding: 20px;
+    }
+}
